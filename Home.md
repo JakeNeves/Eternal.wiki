@@ -1,2 +1,2 @@
-[Welcome to the Eternal Mod Wiki](https://cdn.discordapp.com/attachments/706135163737997412/706149963825938432/Eternal_Logo.png)
+![](https://cdn.discordapp.com/attachments/706135163737997412/706149963825938432/Eternal_Logo.png)
 ### Under Construction...

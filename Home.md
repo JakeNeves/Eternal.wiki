@@ -5,8 +5,11 @@ Eternal Adds Two Pre-Hardmode Bosses, both Post-Skeletron, Ten Hardmode Bosses (
 The Mod Itself is still under major W.I.P Right Now, Once we have all the Hardmode and fifteen Post-Moon Lord Bosses Implemented, the five Post-Moon Lord Bosses, is planned to be Superbosses! Which Makes a Total of Thirty Two Bosses!
 
 Developers
+
 JakeTEM (Me) - Creator/Lead Developer
+
 Jaer Hend/Jerrhead - Spritework
+
 Nakroxis/Atisheno - Jr. Programmer
 
 JakeTEM's Discord Server > https://discord.gg/GJYKRBt

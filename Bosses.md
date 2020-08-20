@@ -1,5 +1,7 @@
 Eternal Mod Bosses (No Images Available Yet...)
 
+-------------------
+
 Pre-Hardmode Bosses
 
 -------------------
@@ -17,7 +19,7 @@ Dunekeeper - 9000 HP, 1200 HP in Expert, 12000 HP in Hell Mode
 Behaviour > Flies Towards the player, Fires Laseres, and Sometimes spawns Lightning Orbs.
 However the boss is still a WIP Right Now!
 
-===================
+-------------------
 
 Hardmode Bosses (One for now...)
 

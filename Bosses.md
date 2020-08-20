@@ -2,7 +2,7 @@
 
 -------------------
 
-Pre-Hardmode Bosses
+## Pre-Hardmode Bosses
 
 -------------------
 
@@ -21,7 +21,7 @@ However the boss is still a WIP Right Now!
 
 -------------------
 
-Hardmode Bosses (One for now...)
+## Hardmode Bosses (One for now...)
 
 -------------------
 

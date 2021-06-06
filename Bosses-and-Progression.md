@@ -65,3 +65,5 @@ lasers will fire.
 It's recommended that you have 4 platform layers
 in the arena, this will make it easy to dodge the lasers and hands
 you may also want a jump boosting accessory such as the frog leg and/or the balloon
+
+[Dunekeeper Lore](https://github.com/JakeNeves/Eternal/wiki/Lore#the-dunekeeper)

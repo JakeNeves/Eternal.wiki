@@ -33,6 +33,8 @@ It's recommended that you have 3-6 platform layers
 in the arena, this will make it easy to dodge the carmanite parasites
 you may also want a dashing accessory such as the Shield of Cthulhu
 
+[Carmanite Scouter Lore](https://github.com/JakeNeves/Eternal/wiki/Lore#the-carmanite-scouter)
+
 -------------------
 
 ### Dunekeeper

@@ -35,7 +35,7 @@ you may also want a dashing accessory such as the Shield of Cthulhu
 
 [Carmanite Scouter Lore](https://github.com/JakeNeves/Eternal/wiki/Lore#the-carmanite-scouter)
 
--------------------
+-------------------------------
 
 ### Dunekeeper
 
@@ -67,3 +67,30 @@ in the arena, this will make it easy to dodge the lasers and hands
 you may also want a jump boosting accessory such as the frog leg and/or the balloon
 
 [Dunekeeper Lore](https://github.com/JakeNeves/Eternal/wiki/Lore#the-dunekeeper)
+
+-------------------------------
+
+## Hardmode
+
+### Incinerius
+
+Incinerius is an early-Hardmode boss, that can be fought after the Wall of Flesh
+Recommended you have either Adamantite or Titanium Armor.
+
+![](https://cdn.discordapp.com/attachments/744321543932346542/759718023002062858/IncinerusAnimationTest.gif)
+
+HP: 20000 [22000 in Expert Mode, 24000 in Hell Mode]
+DMG: 12 [14 in Expert Mode, 24 in Hell Mode]
+
+Can be Summoned using the Relic of Inferno
+
+### The Fight
+
+Incinerius will charge towards the player, spawn Incineration Stones
+that must be defeated before continuing to fight Incinerius, he will
+also fireballs in four directions.
+
+### Arena
+
+It's Recommended you use your Wall of Flesh arena, and add a second
+layer of platforms above or below, 16 blocks apart.

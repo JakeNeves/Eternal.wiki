@@ -11,6 +11,12 @@ that had fallen from space, onto the surface of the earth, leaving Sebastion and
 
 --------------------------
 
+# Bosses
+
+### Pre-Hardmode
+
+--------------------------
+
 ## The Carmanite Scouter
 
 The monstrosity created by a comet sample and blood fusing and mutating, the Carmanite Scouter was a horrific monster of pure flesh, blood and terror, mutated from the comet sample, the Carmanite Scouter eventually started to spread an infestation, throughout the night, various monsters were affected by the infestation, mutating their bodies into something horrifying, Carmanite Parasites burrow into innocent creatures, transforming and mutating them into parasitic, horrors that were once harmless, are now vicious and blood-thirsty mutated monstrosities.
@@ -20,3 +26,13 @@ The monstrosity created by a comet sample and blood fusing and mutating, the Car
 ## The Dunekeeper
 
 A man-made idol, guarded the tomb of a formal king of the desert. One day, an ominous spirit possessed the idol and hexed it, then it proceeded to destroy the tomb and create a beacon of thunder, to call upon a powerful emissary of thunder, "Thunderius", one of the emissaries of a powerful trio to empower the ominous spirit and roam freely in the desert, later when a group of explorers found remains of the tomb, one of the members became paralyzed to the idol, the group proceeded to fight back against the idol, but to later get electrocuted to death, only someone with no fear of paralysis would battle face to face with the idol...
+
+--------------------------
+
+### Hardmode
+
+--------------------------
+
+## Incinerius
+
+Created from the terrain of The Ashpit, Incinerius was brought to life with fire and chaotic energy harnessed from the depths if The Underworld. Later that same day, people coming into The Ashpit were greeted by Incinerius. Incinerius, viciously attacked the innocent visitors coming into The Ashpit, only to be greeted by a powerful primordial, "Flaremutara", the emissary of fire and one of the emissaries of a powerful trio. Flaremutara proceeded to capture Incinerius into a ring of fire, only for him to obey and respect Flaremutara, Incinerius was tasked with keeping The Ashpit Isolated... Incinerius later then betrayed Flaremutara six years later, creating decoys of himself to seal himself away and The Ashpit for Eternity, in the relic of inferno...

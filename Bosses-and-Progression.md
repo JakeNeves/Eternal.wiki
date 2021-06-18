@@ -94,3 +94,5 @@ also fireballs in four directions.
 
 It's Recommended you use your Wall of Flesh arena, and add a second
 layer of platforms above or below, 16 blocks apart.
+
+[Incinerius Lore](https://github.com/JakeNeves/Eternal/wiki/Lore#incinerius)

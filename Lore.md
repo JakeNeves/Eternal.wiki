@@ -36,3 +36,15 @@ A man-made idol, guarded the tomb of a formal king of the desert. One day, an om
 ## Incinerius
 
 Created from the terrain of The Ashpit, Incinerius was brought to life with fire and chaotic energy harnessed from the depths of The Underworld. Later that same day, people coming into The Ashpit were greeted by Incinerius. Incinerius, viciously attacked the innocent visitors coming into The Ashpit, only to be greeted by a powerful primordial, "Flaremutara", the emissary of fire and one of the emissaries of a powerful trio. Flaremutara proceeded to capture Incinerius into a ring of fire, only for him to obey and respect Flaremutara, Incinerius was tasked with keeping The Ashpit Isolated... Incinerius later then betrayed Flaremutara six years later, creating decoys of himself to seal himself away and The Ashpit for Eternity, in the relic of inferno...
+
+--------------------------
+
+## The Subzero Elemental
+
+A Construct of ice and ancient debris, the Subzero Elemental was formed as a guardian to protect the archmage's ice castle before it collapsed... The Subzero Elemental later was found covered in rubble from the collapse of the castle! The archmage was unable to be found, however a giant ice construct was spotted roaming the tundra mindlessly. The Subzero Elemental than disappeared into the everlasting blizzard, never to be seen for years! When a tyrant one day, found a glacial chunk inscribed in a sacred primordial language. Upon reading the inscription, the Subzero Elemental soon manifested before him... The Subzero Elemental later began viciously attacking the tyrant before collapsing and disintegrating into the blizzard before the tyrant's very eyes.
+
+--------------------------
+
+## Empraynia
+
+A dream eater, formally a king... Empraynia's spirit was carried on by otherworldly cultists... Empraynia's body was sealed in the tomb in the desert, before the Dunekeeper was possessed by an unknown presence. In honor of several attempts to resurrect Empraynia, countless sacrifices have been made to the outer gods, death and other mischievous events were plentiful! Until one day the cultists later decided to seal his spirit in a hyperloaded affliction to preserve his formal embodiment...

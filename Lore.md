@@ -1,9 +1,9 @@
 
-# Some lore on everything you would need to know if you want to get deep into theories based on events of the mod.
+## Some lore on everything you would need to know if you want to get deep into theories based on events of the mod.
 
 --------------------------
 
-## Sebastion Kox and SERT
+# Sebastion Kox and SERT
 
 Dr. Sebastion Kox, an Inventor who is also a part-time scientist and is a leader of a research group, SERT (Space Entity Research Team),
 SERT studies the life in space and collects samples of unknown cosmic substances to research. One day, the facility of SERT was wreckened by a comet

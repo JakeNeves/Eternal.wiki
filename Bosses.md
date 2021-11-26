@@ -1,5 +1,3 @@
-# Bosses and Progression
-
 -------------------------------
 
 ## Pre-Hardmode
